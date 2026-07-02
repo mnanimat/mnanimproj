@@ -1,0 +1,24 @@
+MN ANIMAT — PUBLICAÇÃO CORRIGIDA NA VERCEL
+
+IMPORTANTE: substitua o projeto inteiro. Não mantenha o package-lock.json antigo.
+
+1. No GitHub, abra o repositório mnanimat/mnanimats.
+2. Apague os arquivos antigos ou envie todos os arquivos deste pacote substituindo os existentes.
+3. Confirme que NÃO existe package-lock.json no repositório.
+4. Confirme que existem na raiz:
+   - package.json
+   - vercel.json
+   - .npmrc
+   - next.config.mjs
+5. Faça commit com a mensagem:
+   fix: rebuild project and correct Vercel installation
+6. Na Vercel, abra Settings > General e use Node.js 22.x.
+7. Framework Preset: Next.js.
+8. Root Directory: ./
+9. Em Deployments, clique em Redeploy.
+10. Desmarque Use existing Build Cache.
+
+O comando esperado no novo log é:
+npm install --no-package-lock --registry=https://registry.npmjs.org/ --no-audit --no-fund
+
+Não recoloque o package-lock.json antigo, pois ele aponta para um registro privado.
